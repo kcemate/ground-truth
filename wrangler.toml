@@ -1,0 +1,11 @@
+name = "ground-truth-coach"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-25"
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "USAGE"
+id = "YOUR_KV_NAMESPACE_ID"
+

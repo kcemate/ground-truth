@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d4ed8">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<title>Ground Truth, a first principles coach, by Kyle Cemate</title>
+<meta name="description" content="A short course that teaches first principles thinking: break a problem down to what you know is true, then build a new answer from there. By Kyle Cemate.">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ground Truth">
+<meta property="og:title" content="Ground Truth, a first principles coach, by Kyle Cemate">
+<meta property="og:description" content="A short course that teaches first principles thinking: break a problem down to what you know is true, then build a new answer from there.">
+<meta property="og:url" content="https://ground-truth-coach.pages.dev/">
+<meta property="og:image" content="https://ground-truth-coach.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ground Truth, a first principles coach, by Kyle Cemate">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ground Truth, a first principles coach, by Kyle Cemate">
+<meta name="twitter:description" content="A short course that teaches first principles thinking: break a problem down to what you know is true, then build a new answer from there.">
+<meta name="twitter:image" content="https://ground-truth-coach.pages.dev/og-image.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip-link no-print" href="#main">Skip to main content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-name">Ground Truth</span>
+      <span class="byline">a first principles coach, by Kyle Cemate</span>
+    </div>
+    <nav class="course-nav no-print" aria-label="Course">
+      <a href="#/" id="nav-home">Course</a>
+      <a href="#/rules" id="nav-rules">My rules</a>
+    </nav>
+    <button type="button" id="restart" class="link-btn" hidden>Start over</button>
+  </div>
+</header>
+
+<main class="wrap" id="main" tabindex="-1">
+  <!-- Course home -->
+  <section id="home" class="home" hidden>
+    <h1>Build first principles thinking into your life.</h1>
+    <p class="lead define">First principles thinking means breaking a problem down to what you know is true, then building a new answer from there.</p>
+    <p class="lead">This short course has 12 lessons. Each one takes 1 to 2 minutes. Read the idea, try a one-minute practice, and take one small action this week. The last lesson is the coach, where you solve a real problem of your own.</p>
+    <div class="course-progress">
+      <div class="progress-head"><span id="course-count" class="step-label">0 of 12 lessons done</span></div>
+      <div class="progress" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="course-progress"><div id="course-fill"></div></div>
+    </div>
+    <a href="#/lesson/1" class="btn primary continue" id="continue-btn">Start the course</a>
+    <ol class="course-map" id="course-map"></ol>
+  </section>
+
+  <!-- Lesson -->
+  <section id="lesson" class="lesson" hidden></section>
+
+  <!-- My rules -->
+  <section id="rules" class="rules" hidden>
+    <div class="summary-actions no-print">
+      <button type="button" id="rules-copy" class="btn primary">Copy my rules</button>
+      <button type="button" id="rules-print" class="btn">Print</button>
+      <a href="#/" class="btn">Back to course</a>
+    </div>
+    <article class="sheet" id="rules-sheet">
+      <header class="sheet-head">
+        <div class="sheet-brand">Ground Truth <span>a first principles coach, by Kyle Cemate</span></div>
+      </header>
+      <h1>My rules</h1>
+      <p class="muted" id="rules-empty">Finish a lesson to earn its rule card.</p>
+      <div id="rules-list" class="rules-list"></div>
+    </article>
+  </section>
+
+  <!-- Privacy -->
+  <section id="privacy" class="privacy" hidden>
+    <h1>Privacy</h1>
+    <p>When you answer a practice or talk to the coach, your text is sent to Cloudflare's AI so the coach can reply. Please do not type private details like passwords or other people's personal information.</p>
+    <p>Your course progress, practice answers and coach chat stay on your device, in this browser. We do not store them on a server.</p>
+    <p>The server only keeps a daily count of AI usage, so the app stays within its free daily limit. A short-term limit per visitor also helps stop abuse.</p>
+    <p>There are no ads, no tracking and no outside analytics.</p>
+    <p><a href="#/" class="btn">Back to course</a></p>
+  </section>
+
+  <div id="coach-wrap">
+  <a href="#/" class="link-btn back-course no-print" id="back-course">&larr; Back to course</a>
+  <!-- Start screen -->
+  <section id="start" class="start">
+    <h1>Learn first principles thinking by fixing one of your own work problems.</h1>
+    <p class="lead define">First principles thinking means breaking a problem down to what you know is true, then building a new answer from there.</p>
+    <p class="lead">This coach asks how you know things are true. It finds the facts under your problem. It cuts what you do not need. It helps you build a better way.</p>
+
+    <form id="start-form" class="card start-card">
+      <label for="problem" class="label">What work problem is stuck, slow, or costing too much?</label>
+      <textarea id="problem" rows="4" maxlength="1200" placeholder="Example: Our Monday status meeting takes an hour and nobody uses half of it." required></textarea>
+      <div class="row">
+        <span id="problem-count" class="muted small">0 / 1200</span>
+        <button type="submit" class="btn primary">Start coaching</button>
+      </div>
+      <div class="chips" role="group" aria-label="Example problems">
+        <span class="muted small">Or try one:</span>
+        <button type="button" class="chip" data-ex="Our Monday status meeting takes an hour and nobody uses half of it.">A meeting that eats the week</button>
+        <button type="button" class="chip" data-ex="My team is over budget this quarter and leadership wants cuts.">A budget problem</button>
+        <button type="button" class="chip" data-ex="Expense approvals take two weeks and people keep asking where theirs is.">A slow process</button>
+        <button type="button" class="chip" data-ex="Our product launch is three weeks late and nobody agrees why.">A stuck project</button>
+      </div>
+    </form>
+
+    <h2 class="method-title">The first principles method</h2>
+    <ol class="steps-overview">
+      <li><b>Name the problem</b><span>Say it in one plain sentence.</span></li>
+      <li><b>Find the real goal</b><span>What you need, not the fix you first thought of.</span></li>
+      <li><b>List what you believe</b><span>Write down what you think is true.</span></li>
+      <li><b>Test each belief</b><span>How do you know that is true?</span></li>
+      <li><b>Get to the basic facts</b><span>Keep asking why until you hit the bottom.</span></li>
+      <li><b>Delete what you do not need</b><span>Drop steps and rules that are only habit.</span></li>
+      <li><b>Rebuild</b><span>Make a new way from the facts that are left.</span></li>
+      <li><b>Pick a small first step</b><span>Test it cheaply before you commit.</span></li>
+    </ol>
+  </section>
+
+  <!-- Chat screen -->
+  <section id="chat" class="chat" hidden>
+    <h1 class="sr-only">Coach session: solve a real problem</h1>
+    <div class="progress-box">
+      <div class="progress-head">
+        <span id="step-label" class="step-label">Step 1 of 8: Name the problem</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Coach progress" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" id="progress"><div id="progress-fill"></div></div>
+    </div>
+
+    <div id="messages" class="messages" aria-live="polite"></div>
+
+    <form id="answer-form" class="answer">
+      <label for="answer" class="sr-only">Your answer</label>
+      <textarea id="answer" rows="2" maxlength="1200" placeholder="Type your answer"></textarea>
+      <button type="submit" class="btn primary" id="send">Send</button>
+    </form>
+    <div class="answer-actions">
+      <button type="button" id="finish" class="link-btn">Skip to my summary</button>
+      <span class="muted small">Your chat stays in this browser only. <a href="#/privacy">Privacy</a></span>
+    </div>
+  </section>
+
+  <!-- Summary screen -->
+  <section id="summary" class="summary" hidden>
+    <div class="summary-actions no-print">
+      <button type="button" id="copy" class="btn primary">Copy summary</button>
+      <button type="button" id="print" class="btn">Print</button>
+      <button type="button" id="again" class="btn">Start a new problem</button>
+    </div>
+    <article class="sheet" id="sheet">
+      <header class="sheet-head">
+        <div class="sheet-brand">Ground Truth <span>by Kyle Cemate</span></div>
+        <div class="sheet-date" id="sheet-date"></div>
+      </header>
+      <h1>Your first principles summary</h1>
+
+      <section class="block highlight" id="b-what">
+        <h2 class="sum-h">What to do</h2>
+        <p id="s-what"></p>
+      </section>
+
+      <section class="block">
+        <h2 class="sum-h">The problem</h2>
+        <p id="s-problem"></p>
+      </section>
+      <section class="block" id="b-goal">
+        <h2 class="sum-h">The real goal</h2>
+        <p id="s-goal"></p>
+      </section>
+      <section class="block">
+        <h2 class="sum-h">Assumptions I questioned</h2>
+        <ul id="s-assumptions"></ul>
+      </section>
+      <section class="block">
+        <h2 class="sum-h">The basic truths</h2>
+        <ul id="s-truths"></ul>
+      </section>
+      <section class="block" id="b-deleted">
+        <h2 class="sum-h">What I can delete</h2>
+        <ul id="s-deleted"></ul>
+      </section>
+      <section class="block">
+        <h2 class="sum-h">The new approach</h2>
+        <p id="s-approach"></p>
+      </section>
+      <section class="block highlight">
+        <h2 class="sum-h">First next step</h2>
+        <p id="s-next"></p>
+      </section>
+    </article>
+  </section>
+  </div>
+</main>
+
+<footer class="foot no-print">
+  <div class="wrap">Ground Truth, a first principles coach, by Kyle Cemate. <a href="#/privacy">Privacy</a></div>
+</footer>
+
+<script src="/lessons.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/course.js" defer></script>
+</body>
+</html>

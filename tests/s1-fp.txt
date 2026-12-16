@@ -1,0 +1,44 @@
+PERSON: Our Monday status meeting takes an hour and nobody uses half of it.
+COACH (step 1): How many people are in this meeting and what specific parts are not used?
+PERSON: About 12 people from three teams. It is supposed to keep everyone updated on project status.
+COACH (step 1): What is the actual problem with the meeting: is it that it's too long, people are not getting the updates they need, or something else?
+PERSON: I guess we just need everyone to know what changed and where things are stuck. We do not really need to talk about it live.
+COACH (step 2): What specific information do people need to know from this meeting to do their jobs?
+PERSON: We believe: everyone must attend live. Each team lead gives a verbal update. It has to be an hour. We need slides. It has always been on Monday mornings.
+COACH (step 3) [PUSHBACK]: How do you know everyone must attend live, who decided that?
+PERSON: That is just how we have always done it. Leadership likes seeing everyone together.
+COACH (step 4) [PUSHBACK]: That is habit, not a reason. What actual benefit does leadership get from seeing everyone together?
+PERSON: Honestly I never asked leadership. I have not checked if anyone reads the slides after.
+COACH (step 4) [PUSHBACK]: How do you know the slides are needed at all, what would happen if you stopped making them?
+PERSON: Okay. What I know: the meeting is 60 minutes, 12 people, weekly. The updates could be written. People mostly listen and wait for their turn. Blockers are the only part where people talk to each other.
+COACH (step 5): What is the minimum amount of time needed to discuss blockers, and could that be done with fewer people?
+PERSON: We could cut the slides, cut the round robin verbal updates, and only meet for blockers.
+COACH (step 6): What is the smallest version of a blockers meeting that would still work, and who would need to be there?
+PERSON: Each team lead posts a short written update by Monday 9am with status and blockers. We meet 20 minutes only for blockers that need more than one team.
+COACH (step 7): What is the first small test you can do this week to check if team leads will actually post updates on time?
+PERSON: This Monday, try the written update and a 20 minute blocker meeting, and ask the 12 people if they got what they needed.
+COACH (step 8): Here is your one-page summary.
+
+===== SUMMARY =====
+{
+  "problem": "You felt the Monday status meeting was not using its time well",
+  "goal": "You want to make sure everyone knows what changed and where things are stuck",
+  "assumptions": [
+    "you assumed everyone must attend live",
+    "you assumed each team lead must give a verbal update",
+    "you assumed the meeting had to be an hour",
+    "you assumed slides were needed"
+  ],
+  "truths": [
+    "the updates could be written",
+    "people mostly listen and wait for their turn",
+    "blockers are the only part where people talk to each other"
+  ],
+  "deleted": [
+    "the need for slides",
+    "the need for verbal updates",
+    "the need for a 60 minute meeting"
+  ],
+  "approach": "You will try a new approach where team leads post written updates and you only meet for 20 minutes to discuss blockers that need more than one team",
+  "next_step": "You will test this new approach this Monday by asking team leads to post updates by 9am and having a 20 minute blocker meeting"
+}

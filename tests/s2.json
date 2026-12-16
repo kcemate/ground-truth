@@ -1,0 +1,14 @@
+{
+ "problem": "Expense approvals take two weeks and people keep asking where theirs is.",
+ "answers": [
+  "It depends. It is complicated.",
+  "About 80 expense reports a month. Each one needs sign off from the manager, then finance, then the department head for anything over $50.",
+  "The goal is for people to get paid back quickly and for the company to not pay for things it should not.",
+  "We believe every report needs three approvals. The $50 limit is a company rule. Finance has to check every receipt. People must use the old expense form.",
+  "It is policy. That is how it has always been done.",
+  "The $50 limit was set maybe ten years ago. I do not know who set it or why. Finance told me they mostly just check the total matches the receipts.",
+  "Facts: 80 reports a month, three sign offs, two week average wait. Most reports are small, like under $100. Fraud is rare, maybe one case last year.",
+  "Drop the department head approval for small reports, and let managers approve anything under $250. Finance only spot checks.",
+  "For two weeks, route reports under $250 with only manager approval, and track how long they take and if any bad ones slip through."
+ ]
+}

@@ -1,0 +1,41 @@
+PERSON: Expense approvals take two weeks and people keep asking where theirs is.
+COACH (step 1): How many expense reports are pending approval on a typical day?
+PERSON: It depends. It is complicated.
+COACH (step 1) [PUSHBACK]: That is too vague. Give a typical number of pending reports.
+PERSON: About 80 expense reports a month. Each one needs sign off from the manager, then finance, then the department head for anything over $50.
+COACH (step 1): What is the actual delay causing people to ask where their expense report is, is it the total 2 weeks or just the wait for one of these sign offs?
+PERSON: The goal is for people to get paid back quickly and for the company to not pay for things it should not.
+COACH (step 2): What is the main thing you need to achieve, is it just to pay people back quickly or also to control what the company pays for?
+PERSON: We believe every report needs three approvals. The $50 limit is a company rule. Finance has to check every receipt. People must use the old expense form.
+COACH (step 3) [PUSHBACK]: Who decided that three approvals are needed and why is it still that way?
+PERSON: It is policy. That is how it has always been done.
+COACH (step 3) [PUSHBACK]: That is a habit, not a reason. Who first decided on three approvals and what problem were they trying to solve?
+PERSON: The $50 limit was set maybe ten years ago. I do not know who set it or why. Finance told me they mostly just check the total matches the receipts.
+COACH (step 4) [PUSHBACK]: How do you know that checking the total matches the receipts is necessary for every single report?
+PERSON: Facts: 80 reports a month, three sign offs, two week average wait. Most reports are small, like under $100. Fraud is rare, maybe one case last year.
+COACH (step 5): Is the two week wait mainly due to the three sign offs or something else, like people not submitting reports on time?
+PERSON: Drop the department head approval for small reports, and let managers approve anything under $250. Finance only spot checks.
+COACH (step 7): What makes you think $250 is the right limit for manager approval, is that based on actual data or just a guess?
+PERSON: For two weeks, route reports under $250 with only manager approval, and track how long they take and if any bad ones slip through.
+COACH (step 8): Here is your one-page summary.
+
+===== SUMMARY =====
+{
+  "problem": "The expense approval process takes two weeks and people keep asking where their report is.",
+  "goal": "The goal is for people to get paid back quickly and for the company to not pay for things it should not.",
+  "assumptions": [
+    "The assumption that three approvals are needed was questioned and found to be a habit.",
+    "The assumption that finance needs to check every receipt was questioned and found to be mostly just checking the total matches the receipts."
+  ],
+  "truths": [
+    "80 expense reports are pending approval on a typical month.",
+    "Most reports are small, like under $100.",
+    "Fraud is rare, maybe one case last year."
+  ],
+  "deleted": [
+    "The department head approval for small reports can be dropped.",
+    "Finance does not need to check every receipt, spot checks can be used."
+  ],
+  "approach": "The new approach is to let managers approve reports under $250 with only one approval, and have finance spot check reports.",
+  "next_step": "For two weeks, route reports under $250 with only manager approval, and track how long they take and if any bad ones slip through, starting now."
+}

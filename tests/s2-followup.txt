@@ -1,0 +1,41 @@
+PERSON: Expense approvals take two weeks and people keep asking where theirs is.
+COACH (step 1): How many expense reports are pending approval on average, and how many people are asking about theirs each week?
+PERSON: It depends. It is complicated.
+COACH (step 1) [PUSHBACK]: That is too vague. Give a specific number for how many reports are pending approval on average.
+PERSON: About 80 expense reports a month. Each one needs sign off from the manager, then finance, then the department head for anything over $50.
+COACH (step 1): What is the actual problem with the 2-week wait, is it causing late payments or something else?
+PERSON: The goal is for people to get paid back quickly and for the company to not pay for things it should not.
+COACH (step 2): Is getting paid back in 2 weeks not quick enough, what is the target timeframe for reimbursement?
+PERSON: We believe every report needs three approvals. The $50 limit is a company rule. Finance has to check every receipt. People must use the old expense form.
+COACH (step 3) [PUSHBACK]: Why must finance check every receipt, what would happen if they did not?
+PERSON: It is policy. That is how it has always been done.
+COACH (step 4) [PUSHBACK]: That is a habit, not a reason. Who decided finance must check every receipt, and what problem were they trying to solve?
+PERSON: The $50 limit was set maybe ten years ago. I do not know who set it or why. Finance told me they mostly just check the total matches the receipts.
+COACH (step 4): Is the $50 limit still relevant today, or was it based on conditions that may have changed in the last ten years?
+PERSON: Facts: 80 reports a month, three sign offs, two week average wait. Most reports are small, like under $100. Fraud is rare, maybe one case last year.
+COACH (step 5): What is the actual time finance spends checking each report, is it more than a few minutes?
+PERSON: Drop the department head approval for small reports, and let managers approve anything under $250. Finance only spot checks.
+COACH (step 6): How will you know if spot checking by finance is enough to prevent errors or fraud?
+PERSON: For two weeks, route reports under $250 with only manager approval, and track how long they take and if any bad ones slip through.
+COACH (step 8): Here is your one-page summary.
+
+===== SUMMARY =====
+{
+  "problem": "You have a slow expense approval process that takes two weeks and causes people to ask about the status of their reports.",
+  "goal": "You want people to get paid back quickly and prevent the company from paying for things it should not.",
+  "assumptions": [
+    "You assumed finance must check every receipt, but found they mostly just check the total matches the receipts.",
+    "You assumed the $50 limit is still relevant, but it may have been based on conditions that have changed in the last ten years."
+  ],
+  "truths": [
+    "80 expense reports are pending approval on average per month.",
+    "Most reports are small, like under $100.",
+    "Fraud is rare, maybe one case last year."
+  ],
+  "deleted": [
+    "Department head approval for small reports.",
+    "Finance checking every receipt."
+  ],
+  "approach": "You will simplify the approval process by letting managers approve reports under $250 and having finance spot check reports.",
+  "next_step": "You will test this new approach for two weeks by routing reports under $250 with only manager approval and tracking how long they take and if any bad ones slip through."
+}

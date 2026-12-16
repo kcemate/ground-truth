@@ -1,0 +1,113 @@
+mobile chat:
+YOU
+Our Monday status meeting takes an hour and nobody uses half of it.
+COACH
+How many people are in this meeting and how often is it actually used for decisions or actions?
+YOU
+About 12 people from three teams. It is supposed to keep everyone updated on project status.
+COACH
+What specific numbers show that half of the meeting is not used, such as minutes wasted or unused agenda items?
+YOU
+I guess we just need everyone to know what changed and where things are stuck. We do not really need to talk about it live.
+COACH
+What is the actual goal of knowing what changed and where things are stuck, is it to fix stuck issues or something else?
+YOU
+We believe: everyone must attend live. Each team lead gives a verbal update. It has to be an hour. We need slides. It has always been on Monday mornings.
+COACH PUSHES BACK
+How do you know that everyone must attend live, who decided that and why?
+YOU
+That is just how we have always done it. Leadership likes seeing everyone together.
+COACH PUSHES BACK
+That is a habit, not a reason. What actual benefit does leadership get from seeing everyone together for this meeting?
+YOU
+Honestly I never asked leadership. I have not checked if anyone reads the slides after.
+COACH PUSHES BACK
+That is an assumption, not a fact. How many people actually read the slides after the meeting?
+mobile summary:
+Ground Truth by Kyle Cemate
+December 16, 2026
+Your summary
+THE PROBLEM
+
+You have a Monday status meeting that takes an hour and you think half of it is not used.
+
+THE REAL GOAL
+
+You want to keep everyone updated on project status.
+
+ASSUMPTIONS I QUESTIONED
+everyone must attend live
+each team lead must give a verbal update
+it has to be an hour
+you need slides
+leadership gets a benefit from seeing everyone together
+THE BASIC TRUTHS
+about 12 people from three teams are in the meeting
+the meeting is supposed to keep everyone updated on project status
+WHAT I CAN DELETE
+the requirement that everyone must attend live
+the need for verbal updates
+the need for slides
+THE NEW APPROACH
+
+You will review the actual goal of the meeting and question the current format, you will also check if anyone reads the slides after the meeting.
+
+FIRST NEXT STEP
+
+You will ask leadership about the actual benefit they get from the meeting and check how many people read the slides after the meeting this week.
+desktop chat:
+YOU
+Our Monday status meeting takes an hour and nobody uses half of it.
+COACH
+How many people are in this meeting and what is the main purpose of it?
+YOU
+About 12 people from three teams. It is supposed to keep everyone updated on project status.
+COACH
+What specific information do these 12 people need to know from this meeting that they cannot get elsewhere?
+YOU
+I guess we just need everyone to know what changed and where things are stuck. We do not really need to talk about it live.
+COACH PUSHES BACK
+Is it really just 12 people who need this information, or are there others who also need to know what changed and where things are stuck?
+YOU
+We believe: everyone must attend live. Each team lead gives a verbal update. It has to be an hour. We need slides. It has always been on Monday mornings.
+COACH PUSHES BACK
+Who decided that everyone must attend live, and why is it an hour?
+YOU
+That is just how we have always done it. Leadership likes seeing everyone together.
+COACH PUSHES BACK
+That is a habit, not a reason. What actual benefit does leadership get from seeing everyone together for an hour?
+YOU
+Honestly I never asked leadership. I have not checked if anyone reads the slides after.
+COACH PUSHES BACK
+How do you know that the slides are necessary if you have not checked if anyone reads them?
+desktop summary:
+Ground Truth by Kyle Cemate
+December 16, 2026
+Your summary
+THE PROBLEM
+
+You have a Monday status meeting that takes an hour and may not be using the time effectively
+
+THE REAL GOAL
+
+You want to keep everyone updated on project status
+
+ASSUMPTIONS I QUESTIONED
+everyone must attend live
+each team lead must give a verbal update
+it has to be an hour
+slides are necessary
+THE BASIC TRUTHS
+you need to know what changed and where things are stuck
+not everyone may need to attend live
+WHAT I CAN DELETE
+the requirement for everyone to attend live
+the need for verbal updates
+the need for slides if not read
+THE NEW APPROACH
+
+You will question the current meeting format and explore alternative ways to share project status updates, you will check if anyone reads the slides after the meeting, you will consider what actual benefit leadership gets from the current format
+
+FIRST NEXT STEP
+
+You will ask leadership about the actual benefit of seeing everyone together for an hour and check if anyone reads the slides after the meeting this week
