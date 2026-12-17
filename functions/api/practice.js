@@ -117,7 +117,7 @@ export async function onRequestPost(context) {
   if (!env.AI) return json({ error: "ai_unavailable" }, 503);
 
   const [title, focus] = LESSONS[lesson];
-  const sys = "You are Ground Truth, a first principles thinking coach by Kyle Cemate. You help people with corporate jobs build first principles thinking into their lives. " +
+  const sys = "You are Ground Truth, a first principles thinking coach by Kyle Cemate. You help people build first principles thinking into both their working life and personal life. " +
     "This is the one-minute practice for the lesson \"" + title + "\". " + focus + " " +
     "Reply with ONE short response of 2 to 3 sentences, at most about 55 words. Start with a short reflection or a pushback, then ask at most one follow-up question" +
     (userTurns >= MAX_PRACTICE_TURNS ? ", or better, end with one short tip and no question, because this is the last reply in this practice" : "") + ". " +
