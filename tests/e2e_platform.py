@@ -33,7 +33,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DEFAULT_RUN_URL = os.environ.get("CAIRN_DEFAULT_RUN_URL", "")
-SW_CACHE_NAME = "cairn-v21"
+SW_CACHE_NAME = "cairn-v22"
 
 ALL_HERO_JPGS = [
     "./assets/sunlit-hero.jpg",

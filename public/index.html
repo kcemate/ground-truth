@@ -24,8 +24,8 @@
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
   <meta name="theme-color" content="#FBF6EC">
-  <link rel="stylesheet" href="./assets/react-bits-islands.css?v=21">
-  <link rel="stylesheet" href="./styles.css?v=21">
+  <link rel="stylesheet" href="./assets/react-bits-islands.css?v=22">
+  <link rel="stylesheet" href="./styles.css?v=22">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -1472,7 +1472,7 @@
           </div>
 
           <article class="share-card" id="share-card-preview">
-            <div class="share-card-art">
+            <div class="share-card-art" id="share-card-art">
               <img
                 src="./assets/sunlit-hero.jpg"
                 alt="Sunlit Studio clay blocks floating above a glowing emerald foundation"
@@ -1480,9 +1480,29 @@
                 id="share-card-img"
                 width="1344"
                 height="756"
-                loading="lazy"
                 decoding="async"
               >
+              <div
+                class="share-card-scene"
+                id="share-card-scene"
+                data-scene-mode="first-principles"
+                data-fallback-src="./assets/sunlit-hero.jpg"
+                data-fallback-fp2="./assets/sunlit-fp2-hero.jpg"
+                data-alt-fp2="A floating coral matte-clay glider soaring above three stacked emerald, sage, and butter-gold foundational clay layers"
+                data-fallback-second-order="./assets/sunlit-second-order-hero.jpg"
+                data-alt-second-order="Floating warm coral, butter-gold, and emerald matte clay dominoes rippling above concentric emerald clay rings"
+                data-fallback-so2="./assets/sunlit-so2-hero.jpg"
+                data-alt-so2="Sculpted coral one-way clay archway and open butter-gold reversible doorway with a glowing emerald sphere floating above concentric ripple rings"
+                data-fallback-systems="./assets/sunlit-systems-hero.jpg"
+                data-alt-systems="Floating coral, peach, butter-gold, and tangerine matte clay nodes linked in a glowing emerald loop"
+                data-fallback-sys2="./assets/sunlit-sys2-hero.jpg"
+                data-alt-sys2="A matte-clay emerald triangular fulcrum supporting a sage balance beam where one butter-gold leverage sphere lifts a tall stack of coral clay blocks beside four ascending pastel stepping spheres"
+                data-fallback-gt="./assets/sunlit-gt-hero.jpg"
+                data-alt-gt="A sculpted matte-clay strategy board with a coral pawn and emerald pawn facing each other across a floating butter-gold segmented pie"
+                data-fallback-gt2="./assets/sunlit-gt2-hero.jpg"
+                data-alt-gt2="An emerald matte-clay dais holding a coral auction gavel, a glowing butter-gold signal seal, a terracotta boat with flame beacon, and floating pastel mirror rings"
+                data-interactive="true"
+              ></div>
               <canvas class="share-card-canvas-art" id="share-card-canvas-art" width="960" height="510" hidden></canvas>
               <span class="share-card-pill" id="share-card-pill">First Principles · 1 of 5</span>
             </div>
@@ -2028,22 +2048,22 @@
             <div class="starter-chips" id="apply-fp2-starters"></div>
 
             <label class="field-label" for="apply-fp2-problem">The problem as it first looked</label>
-            <input
-              type="text"
+            <textarea
               id="apply-fp2-problem"
-              class="clay-input"
+              class="clay-input clay-textarea"
+              rows="2"
               maxlength="140"
               placeholder="e.g., Buying a finished rocket to reach Mars costs tens of millions"
-            >
+            ></textarea>
 
             <label class="field-label" for="apply-fp2-goal">Goal, with no solution hiding in it</label>
-            <input
-              type="text"
+            <textarea
               id="apply-fp2-goal"
-              class="clay-input is-emerald-focus"
+              class="clay-input clay-textarea is-emerald-focus"
+              rows="2"
               maxlength="130"
               placeholder="Check your nouns—name what success looks like, not the tool or method"
-            >
+            ></textarea>
             <p class="field-error" id="apply-fp2-error-1" hidden>Enter both the problem and a solution-free goal to continue.</p>
 
             <div class="deck-footer">
@@ -2063,31 +2083,40 @@
 
             <div class="fp2-belief-rows" id="apply-fp2-belief-rows">
               <div class="fp2-belief-row" data-row="1">
-                <input type="text" id="apply-fp2-b1" class="clay-input" maxlength="120" aria-label="Belief 1" placeholder="Belief 1 (e.g., Raw materials cost ~2% of a finished rocket)">
-                <div class="frhg-toggle" role="group" aria-label="Tag belief 1">
-                  <button type="button" class="frhg-pill is-selected" data-tag="F" aria-pressed="true">F</button>
-                  <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
-                  <button type="button" class="frhg-pill" data-tag="H" aria-pressed="false">H</button>
-                  <button type="button" class="frhg-pill" data-tag="G" aria-pressed="false">G</button>
+                <div class="fp2-belief-row-head">
+                  <label class="field-label" for="apply-fp2-b1">Belief 1</label>
+                  <div class="frhg-toggle" role="group" aria-label="Tag belief 1">
+                    <button type="button" class="frhg-pill is-selected" data-tag="F" aria-pressed="true">F</button>
+                    <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
+                    <button type="button" class="frhg-pill" data-tag="H" aria-pressed="false">H</button>
+                    <button type="button" class="frhg-pill" data-tag="G" aria-pressed="false">G</button>
+                  </div>
                 </div>
+                <textarea id="apply-fp2-b1" class="clay-input clay-textarea" rows="2" maxlength="120" placeholder="e.g., Raw materials cost ~2% of a finished rocket"></textarea>
               </div>
               <div class="fp2-belief-row" data-row="2">
-                <input type="text" id="apply-fp2-b2" class="clay-input" maxlength="120" aria-label="Belief 2" placeholder="Belief 2 (e.g., Everyone buys finished from legacy suppliers)">
-                <div class="frhg-toggle" role="group" aria-label="Tag belief 2">
-                  <button type="button" class="frhg-pill" data-tag="F" aria-pressed="false">F</button>
-                  <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
-                  <button type="button" class="frhg-pill is-selected" data-tag="H" aria-pressed="true">H</button>
-                  <button type="button" class="frhg-pill" data-tag="G" aria-pressed="false">G</button>
+                <div class="fp2-belief-row-head">
+                  <label class="field-label" for="apply-fp2-b2">Belief 2</label>
+                  <div class="frhg-toggle" role="group" aria-label="Tag belief 2">
+                    <button type="button" class="frhg-pill" data-tag="F" aria-pressed="false">F</button>
+                    <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
+                    <button type="button" class="frhg-pill is-selected" data-tag="H" aria-pressed="true">H</button>
+                    <button type="button" class="frhg-pill" data-tag="G" aria-pressed="false">G</button>
+                  </div>
                 </div>
+                <textarea id="apply-fp2-b2" class="clay-input clay-textarea" rows="2" maxlength="120" placeholder="e.g., Everyone buys finished from legacy suppliers"></textarea>
               </div>
               <div class="fp2-belief-row" data-row="3">
-                <input type="text" id="apply-fp2-b3" class="clay-input" maxlength="120" aria-label="Belief 3" placeholder="Belief 3 (e.g., A client won't accept a 1-page summary)">
-                <div class="frhg-toggle" role="group" aria-label="Tag belief 3">
-                  <button type="button" class="frhg-pill" data-tag="F" aria-pressed="false">F</button>
-                  <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
-                  <button type="button" class="frhg-pill" data-tag="H" aria-pressed="false">H</button>
-                  <button type="button" class="frhg-pill is-selected" data-tag="G" aria-pressed="true">G</button>
+                <div class="fp2-belief-row-head">
+                  <label class="field-label" for="apply-fp2-b3">Belief 3</label>
+                  <div class="frhg-toggle" role="group" aria-label="Tag belief 3">
+                    <button type="button" class="frhg-pill" data-tag="F" aria-pressed="false">F</button>
+                    <button type="button" class="frhg-pill" data-tag="R" aria-pressed="false">R</button>
+                    <button type="button" class="frhg-pill" data-tag="H" aria-pressed="false">H</button>
+                    <button type="button" class="frhg-pill is-selected" data-tag="G" aria-pressed="true">G</button>
+                  </div>
                 </div>
+                <textarea id="apply-fp2-b3" class="clay-input clay-textarea" rows="2" maxlength="120" placeholder="e.g., A client won't accept a 1-page summary"></textarea>
               </div>
             </div>
 
@@ -2121,13 +2150,13 @@
             <p class="scene-story">Write down both your <strong>go-ahead</strong> result and your <strong>drop-it</strong> result before running the test so you cannot talk yourself out of a clear answer.</p>
 
             <label class="field-label" for="apply-fp2-route">Chosen route (short chain of steps)</label>
-            <input type="text" id="apply-fp2-route" class="clay-input is-emerald-focus" maxlength="130" placeholder="e.g., Run one live local campaign and publish the numbers">
+            <textarea id="apply-fp2-route" class="clay-input clay-textarea is-emerald-focus" rows="2" maxlength="130" placeholder="e.g., Run one live local campaign and publish the numbers"></textarea>
 
             <label class="field-label" for="apply-fp2-std-right">What the standard solution gets right (optional)</label>
-            <input type="text" id="apply-fp2-std-right" class="clay-input" maxlength="120" placeholder="e.g., Structured peer feedback and deadline accountability">
+            <textarea id="apply-fp2-std-right" class="clay-input clay-textarea" rows="2" maxlength="120" placeholder="e.g., Structured peer feedback and deadline accountability"></textarea>
 
             <label class="field-label" for="apply-fp2-test">Small test of the belief it depends on most</label>
-            <input type="text" id="apply-fp2-test" class="clay-input" maxlength="130" placeholder="e.g., Ask 5 real buyers to pay $25 before building the rest">
+            <textarea id="apply-fp2-test" class="clay-input clay-textarea" rows="2" maxlength="130" placeholder="e.g., Ask 5 real buyers to pay $25 before building the rest"></textarea>
 
             <div class="fp2-cost-pair">
               <div>
@@ -2847,7 +2876,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=21" defer></script>
-  <script src="./assets/react-bits-islands.js?v=21" defer></script>
+  <script src="./app.js?v=22" defer></script>
+  <script src="./assets/react-bits-islands.js?v=22" defer></script>
 </body>
 </html>

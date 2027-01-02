@@ -7384,6 +7384,8 @@
 
     celebrateTitle: document.getElementById('celebrate-title'),
     celebrateSub: document.getElementById('celebrate-sub'),
+    shareCardArt: document.getElementById('share-card-art'),
+    shareCardScene: document.getElementById('share-card-scene'),
     shareCardImg: document.getElementById('share-card-img'),
     shareCardCanvasArt: document.getElementById('share-card-canvas-art'),
     shareCardPill: document.getElementById('share-card-pill'),
@@ -11777,6 +11779,31 @@
         'Sunlit Studio clay blocks floating above a glowing emerald foundation';
     }
 
+    if (els.shareCardScene) {
+      const shareSceneMode = isGT2
+        ? 'game-theory-part-2'
+        : isGT
+        ? 'game-theory'
+        : isSys2
+        ? 'systems-thinking-part-2'
+        : isSys
+        ? 'systems-thinking'
+        : isSO2
+        ? 'second-order-part-2'
+        : isSO
+        ? 'second-order'
+        : isFP2
+        ? 'first-principles-part-2'
+        : 'first-principles';
+      els.shareCardScene.setAttribute('data-scene-mode', shareSceneMode);
+      if (!els.shareCardScene.hasAttribute('data-rb-clay-scene')) {
+        els.shareCardScene.setAttribute('data-rb-clay-scene', '');
+      }
+      if (typeof window.mountReactBits === 'function' && els.shareCardArt) {
+        window.mountReactBits(els.shareCardArt);
+      }
+    }
+
     els.shareCardQuote.textContent = `“${activeSession.takeaway}”`;
     els.shareCardScenario.textContent = `${activeSession.domain} · ${activeSession.scenario}`;
     els.copyShareLabel.textContent = 'Copy text';
@@ -12765,6 +12792,19 @@
   let applyFp2Step = 1;
   let applyFp2Tags = { 1: 'F', 2: 'H', 3: 'G' };
 
+  function autoSizeClayTextarea(el) {
+    if (!el || el.tagName !== 'TEXTAREA') return;
+    el.style.height = 'auto';
+    if (el.scrollHeight > 0) {
+      el.style.height = `${el.scrollHeight}px`;
+    }
+  }
+
+  function autoSizeClayTextareas(scope) {
+    if (!scope) return;
+    scope.querySelectorAll('textarea.clay-textarea').forEach(autoSizeClayTextarea);
+  }
+
   function syncFp2BeliefTags() {
     if (!els.applyFp2BeliefRows) return;
     els.applyFp2BeliefRows.querySelectorAll('.fp2-belief-row').forEach((row) => {
@@ -12833,6 +12873,7 @@
         els.applyFp2Error1.hidden = true;
         els.applyFp2Starters.querySelectorAll('.starter-chip').forEach((c) => c.classList.remove('is-picked'));
         btn.classList.add('is-picked');
+        autoSizeClayTextareas(els.applyFp2Modal);
       });
       els.applyFp2Starters.appendChild(btn);
     });
@@ -12840,6 +12881,7 @@
     renderApplyFp2Step();
     els.applyFp2Modal.hidden = false;
     document.body.classList.add('modal-open');
+    window.requestAnimationFrame(() => autoSizeClayTextareas(els.applyFp2Modal));
     els.applyFp2Problem.focus();
   }
 
@@ -12861,6 +12903,7 @@
       dot.classList.toggle('is-current', n === applyFp2Step);
       dot.classList.toggle('is-done', n < applyFp2Step);
     });
+    window.requestAnimationFrame(() => autoSizeClayTextareas(els.applyFp2Modal));
   }
 
   function saveUserBreakdown() {
@@ -14190,6 +14233,18 @@
       syncFp2BeliefTags();
     });
   }
+  if (els.applyFp2Modal) {
+    els.applyFp2Modal.addEventListener('input', (e) => {
+      if (e.target && e.target.classList && e.target.classList.contains('clay-textarea')) {
+        autoSizeClayTextarea(e.target);
+      }
+    });
+    window.addEventListener('resize', () => {
+      if (!els.applyFp2Modal.hidden) {
+        autoSizeClayTextareas(els.applyFp2Modal);
+      }
+    });
+  }
   if (els.applyFp2SaveBtn) {
     els.applyFp2SaveBtn.addEventListener('click', saveUserBreakdown);
   }
@@ -14686,7 +14741,7 @@
   let authBusy = false;
   let syncBridgeLoadPromise = null;
   let syncBridgeInitialized = false;
-  const SYNC_SCRIPT_SRC = './assets/firebase-sync.js?v=21';
+  const SYNC_SCRIPT_SRC = './assets/firebase-sync.js?v=22';
 
   function safeAvatarUrl(rawUrl) {
     if (typeof rawUrl !== 'string' || !rawUrl.trim()) return '';
